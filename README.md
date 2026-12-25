@@ -50,8 +50,10 @@ Hey there! I'm a CS undergrad who is excited about building things from scratch.
 ### Let's Connect!
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/kathrina-elangbam-03b6692b3/"><img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn" /></a>
   <a href="https://kathrinaelangbam.xyz/"><img src="https://img.shields.io/badge/Portfolio-222222?style=for-the-badge&logo=web" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/kathrina-elangbam-03b6692b3/"><img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn" /></a>
+  <a href="https://kathrinaelangbam.xyz/resume"><img src="https://img.shields.io/badge/Resume-222222?style=for-the-badge&logo=web" alt="Resume" /></a>
+
 </p>
 
 <p align="center">
